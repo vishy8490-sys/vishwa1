@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Lumina AI Tutor",
+  "description": "An advanced AI-powered tutoring platform that uses the Feynman technique to help students master complex subjects through interactive dialogue.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
